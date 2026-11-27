@@ -1,0 +1,426 @@
+[
+  {
+    "id": "russia",
+    "name": "Russland",
+    "shortName": "Russland",
+    "isoCode": "RU",
+    "category": "power",
+    "cooperationScore": 9.3,
+    "humanRightsScore": 0.9,
+    "scores2021": {
+      "cooperationScore": 4.6,
+      "humanRightsScore": 1.4
+    },
+    "subScores": {
+      "diplomacy": 9.8,
+      "trade": 8.6,
+      "security": 9.5,
+      "sanctions": 0.5,
+      "nonRecognition": 0.2,
+      "womensRightsPressure": 2.0
+    },
+    "labelPlacement": "left",
+    "diplomaticStatus": "Vollständige diplomatische Anerkennung (Juli 2025)",
+    "summary": "Erster Staat weltweit, der die Taliban-Regierung nach Streichung von der Terrorliste offiziell anerkannt hat.",
+    "keyInterests": [
+      "IS-K-Bekämpfung",
+      "Zentralasien-Einfluss",
+      "Energie- & Agrarexporte",
+      "Transit nach Südasien"
+    ],
+    "hardFacts": [
+      {
+        "year": "2025 (April)",
+        "text": "Der Oberste Gerichtshof streicht die Taliban nach 22 Jahren von der russischen Liste terroristischer Organisationen.",
+        "source": "Oberster Gerichtshof RF / Reuters",
+        "sourceUrl": "https://www.crisisgroup.org/asia/south-asia/afghanistan"
+      },
+      {
+        "year": "2025 (Juli)",
+        "text": "Russland erkennt als weltweit erster Staat die Taliban-Regierung offiziell diplomatisch an und akkreditiert ihren Botschafter.",
+        "source": "International Crisis Group",
+        "sourceUrl": "https://www.crisisgroup.org/asia/south-asia/afghanistan"
+      },
+      {
+        "year": "2024–2026",
+        "text": "Nach dem IS-K-Anschlag auf die Crocus City Hall (März 2024) vertieft Moskau die Sicherheitskooperation mit Kabul und koordiniert Regionalpartner im Moskau-Format.",
+        "source": "Außenministerium RF / ICG",
+        "sourceUrl": "https://www.crisisgroup.org/asia/south-asia/afghanistan"
+      }
+    ],
+    "contradiction": "Bezeichnet die Taliban als „Verbündete im Kampf gegen den Terror“ und verleiht dem Regime volle diplomatische Legitimität – während systematische Frauenrechtsverletzungen in Moskaus Politik faktisch keine Bedingung mehr spielen.",
+    "prClaim": "„Pragmatische Terrorabwehr und regionale Stabilität.“",
+    "hardReality": "Erkennt die Taliban Juli 2025 als erster Staat offiziell an – bei 0 Auflagen für Frauenrechte."
+  },
+  {
+    "id": "china",
+    "name": "China",
+    "shortName": "China",
+    "isoCode": "CN",
+    "category": "power",
+    "cooperationScore": 8.7,
+    "humanRightsScore": 2.1,
+    "scores2021": {
+      "cooperationScore": 5.4,
+      "humanRightsScore": 1.8
+    },
+    "subScores": {
+      "diplomacy": 9.0,
+      "trade": 8.9,
+      "security": 8.2,
+      "sanctions": 1.0,
+      "nonRecognition": 3.0,
+      "womensRightsPressure": 2.3
+    },
+    "labelPlacement": "right",
+    "diplomaticStatus": "Botschafter akkreditiert (De-facto-Normalisierung)",
+    "summary": "Wichtigster Rohstoff- und Infrastrukturpartner Kabuls – diplomatisch auf Botschafterebene präsent, ohne formelle Anerkennung.",
+    "keyInterests": [
+      "Kupfer & Lithium (Mes Aynak)",
+      "Ölförderung (Amu Darja)",
+      "Sicherheit für Xinjiang (ETIM)",
+      "CPEC- & Seidenstraßen-Stabilität"
+    ],
+    "hardFacts": [
+      {
+        "year": "2023–2024",
+        "text": "China entsendet im September 2023 als erstes Land einen neuen Botschafter nach Kabul und nimmt im Januar 2024 offiziell das Beglaubigungsschreiben des Taliban-Botschafters in Peking entgegen.",
+        "source": "Außenministerium VR China",
+        "sourceUrl": "https://www.fmprc.gov.cn/eng/"
+      },
+      {
+        "year": "2023",
+        "text": "Chinesische Unternehmen schließen einen 25-Jahres-Vertrag zur Ölförderung im Amu-Darja-Becken (geplantes Investitionsvolumen ca. 540 Mio. USD in den ersten drei Jahren).",
+        "source": "Reuters / Bergbauministerium",
+        "sourceUrl": "https://www.worldbank.org/en/country/afghanistan"
+      },
+      {
+        "year": "2024",
+        "text": "Gemeinsamer Baubeginn für Zufahrtsstraßen zur gigantischen Kupfermine Mes Aynak in der Provinz Logar unter Beteiligung des chinesischen Botschafters Zhao Xing.",
+        "source": "Botschaft VR China Kabul",
+        "sourceUrl": "https://www.crisisgroup.org/asia/south-asia/afghanistan"
+      }
+    ],
+    "contradiction": "Fordert diplomatisch eine „inklusive Regierung“ und vermeidet offiziell das Wort Anerkennung – schafft aber durch Botschafter-Akkreditierung und langfristige Rohstoffverträge faktenbasierte Stabilität für das Regime ohne Menschenrechtsauflagen.",
+    "prClaim": "„Wirtschaftliche Entwicklung und Nichteinmischung.“",
+    "hardReality": "540-Mio.-$-Ölvertrag & Botschaftertausch sichern Rohstoffe, während Mädchenschulen dicht bleiben."
+  },
+  {
+    "id": "uzbekistan",
+    "name": "Usbekistan",
+    "shortName": "Usbekistan",
+    "isoCode": "UZ",
+    "category": "neighbor",
+    "cooperationScore": 8.0,
+    "humanRightsScore": 3.2,
+    "scores2021": {
+      "cooperationScore": 5.2,
+      "humanRightsScore": 2.8
+    },
+    "subScores": {
+      "diplomacy": 8.2,
+      "trade": 8.8,
+      "security": 7.0,
+      "sanctions": 1.5,
+      "nonRecognition": 4.2,
+      "womensRightsPressure": 3.9
+    },
+    "labelPlacement": "top",
+    "diplomaticStatus": "Botschafter akkreditiert & enge Handelsintegration",
+    "summary": "Motor der zentralasiatischen Öffnung gegenüber Kabul – mit Fokus auf Eisenbahnkorridore, Stromexporte und Wasserdiplomatie.",
+    "keyInterests": [
+      "Trans-Afghan-Eisenbahn",
+      "Zentralasien-Handelskorridor",
+      "Wasserrechte (Amu Darja / Qosh-Tepa)",
+      "Stromexporte & Grenzsicherheit"
+    ],
+    "hardFacts": [
+      {
+        "year": "2024",
+        "text": "Usbekistan akkreditiert einen Taliban-Botschafter in Taschkent und eröffnet das grenzüberschreitende „Termez International Trade Center“ mit visafreiem Zugang für afghanische Händler.",
+        "source": "Außenministerium Usbekistan",
+        "sourceUrl": "https://www.crisisgroup.org/asia/south-asia/afghanistan"
+      },
+      {
+        "year": "2025–2026",
+        "text": "Zentralasiatische Korridore – maßgeblich über Usbekistan – wickeln rund 48 % der afghanischen Importe ab und verdrängen Pakistan als Haupttransitachse.",
+        "source": "Weltbank",
+        "sourceUrl": "https://www.worldbank.org/en/country/afghanistan"
+      },
+      {
+        "year": "2023–2026",
+        "text": "Trotz massiver Sorgen um den afghanischen Qosh-Tepa-Kanal (Wasserentnahme aus dem Amu Darja) setzt Taschkent auf bilaterale Verhandlungen und die geplante Trans-Afghan-Bahn statt auf Sanktionen.",
+        "source": "Times of Central Asia / ASPI",
+        "sourceUrl": "https://www.lowyinstitute.org"
+      }
+    ],
+    "contradiction": "Positioniert sich international als reformorientierter Wirtschafts-Hub Zentralasiens, erkauft sich jedoch Grenzsicherheit und den Zugang zu Südasien durch nahezu bedingungslose wirtschaftliche Einbindung der Taliban.",
+    "prClaim": "„Gute Nachbarschaft, Handel und Armutsbekämpfung.“",
+    "hardReality": "Zentralasien übernimmt ~48 % der Importe und füllt Kabuls Zollkassen ohne Auflagen."
+  },
+  {
+    "id": "iran",
+    "name": "Iran",
+    "shortName": "Iran",
+    "isoCode": "IR",
+    "category": "neighbor",
+    "cooperationScore": 7.1,
+    "humanRightsScore": 1.9,
+    "scores2021": {
+      "cooperationScore": 4.5,
+      "humanRightsScore": 2.5
+    },
+    "subScores": {
+      "diplomacy": 7.0,
+      "trade": 8.5,
+      "security": 5.8,
+      "sanctions": 0.8,
+      "nonRecognition": 3.0,
+      "womensRightsPressure": 1.9
+    },
+    "labelPlacement": "left",
+    "diplomaticStatus": "Botschaft an Taliban übergeben (pragmatische Kooperation)",
+    "summary": "Zweiter großer Handelsgewinner nach der Pakistan-Krise – trotz Konflikten um Wasserrechte und Geflüchtete.",
+    "keyInterests": [
+      "Handelskorridor & Hafen Tschabahar",
+      "Helmand-Wasserrechte",
+      "Grenz- & Drogenkontrolle",
+      "Rückführung afghanischer Geflüchteter"
+    ],
+    "hardFacts": [
+      {
+        "year": "2023",
+        "text": "Teheran übergibt die afghanische Botschaft an Taliban-Diplomaten und forciert den Güterverkehr über die Eisenbahnverbindung Khaf–Herat.",
+        "source": "SpecialEurasia / ICG",
+        "sourceUrl": "https://www.crisisgroup.org/asia/south-asia/afghanistan"
+      },
+      {
+        "year": "2025–2026",
+        "text": "Rund 46 % der afghanischen Importe laufen über iranische Transitrouten und den Hafen Tschabahar – gestützt durch gezielte iranische Zoll- und Hafennachlässe.",
+        "source": "Weltbank",
+        "sourceUrl": "https://www.worldbank.org/en/country/afghanistan"
+      },
+      {
+        "year": "2023–2025",
+        "text": "Konflikte um Wasserquoten des Helmand-Flusses sowie umfangreiche Abschiebungen afghanischer Migranten sorgen für Spannungen, ohne den Handelsboom auszubremsen.",
+        "source": "Lowy Institute / UNHCR",
+        "sourceUrl": "https://www.unhcr.org/countries/afghanistan"
+      }
+    ],
+    "contradiction": "Beklagt öffentlich die Lage schiitischer Hazara und streitet mit Kabul um das Helmand-Wasser – sichert dem Regime gleichzeitig aber über subventionierte Hafen- und Transitrouten lebenswichtige Versorgungsadern.",
+    "prClaim": "„Regionale Konnektivität und nachbarschaftliche Hilfe.“",
+    "hardReality": "Subventioniert ~46 % der Importe über Tschabahar – und schiebt Hunderttausende Afghanen ab."
+  },
+  {
+    "id": "india",
+    "name": "Indien",
+    "shortName": "Indien",
+    "isoCode": "IN",
+    "category": "power",
+    "cooperationScore": 6.0,
+    "humanRightsScore": 3.3,
+    "scores2021": {
+      "cooperationScore": 1.2,
+      "humanRightsScore": 4.8
+    },
+    "subScores": {
+      "diplomacy": 6.4,
+      "trade": 6.2,
+      "security": 5.4,
+      "sanctions": 1.8,
+      "nonRecognition": 4.8,
+      "womensRightsPressure": 3.3
+    },
+    "labelPlacement": "left",
+    "diplomaticStatus": "Technische Mission auf Botschaftsebene in Kabul",
+    "summary": "Pragmatische Rückkehr nach Kabul, um Pakistans strategischen Verlust auszunutzen und den Zugang über Tschabahar zu sichern.",
+    "keyInterests": [
+      "Eindämmung Pakistans",
+      "Hafen Tschabahar (Iran-Korridor)",
+      "Terrorabwehr (anti-indische Gruppen)",
+      "Präsenz im Moskau-Format"
+    ],
+    "hardFacts": [
+      {
+        "year": "2022–2025",
+        "text": "Nach dem Abzug 2021 wertet Indien seine Präsenz in Kabul schrittweise zu einer technischen Mission auf Botschaftsebene auf und führt Gespräche bis auf Ministerebene.",
+        "source": "Asia Times / MEA Indien",
+        "sourceUrl": "https://www.mea.gov.in/"
+      },
+      {
+        "year": "2024–2025",
+        "text": "Neu-Delhi nutzt den iranischen Hafen Tschabahar als alternative Handelsroute nach Afghanistan unter Umgehung Pakistans und liefert humanitäre Güter.",
+        "source": "KabulNow / MEA Indien",
+        "sourceUrl": "https://www.mea.gov.in/"
+      },
+      {
+        "year": "2025–2026",
+        "text": "Parallel zur militärischen Eskalation zwischen Pakistan und Afghanistan baut Indien seine Kontakte zur Taliban-Führung – einschließlich Treffen mit Außenminister Muttaqi – deutlich aus.",
+        "source": "ThinkChina / Asia Times",
+        "sourceUrl": "https://www.crisisgroup.org/asia/south-asia/afghanistan"
+      }
+    ],
+    "contradiction": "Betont demokratische Werte und war über 20 Jahre enger Partner der afghanischen Republik – baut angesichts der Rivalität mit Pakistan aber schrittweise diplomatische Brücken zum Taliban-Regime ohne sichtbare Menschenrechtskonditionen.",
+    "prClaim": "„Humanitäre Hilfe und historische Freundschaft.“",
+    "hardReality": "Wertet Kabul-Mission auf und trifft Taliban-Minister, primär um Pakistan auszustechen."
+  },
+  {
+    "id": "pakistan",
+    "name": "Pakistan",
+    "shortName": "Pakistan",
+    "isoCode": "PK",
+    "category": "neighbor",
+    "cooperationScore": 2.4,
+    "humanRightsScore": 1.8,
+    "scores2021": {
+      "cooperationScore": 7.8,
+      "humanRightsScore": 1.5
+    },
+    "subScores": {
+      "diplomacy": 2.5,
+      "trade": 2.2,
+      "security": 2.5,
+      "sanctions": 1.2,
+      "nonRecognition": 3.0,
+      "womensRightsPressure": 1.2
+    },
+    "labelPlacement": "top",
+    "diplomaticStatus": "Schwer gestört / Grenzschließungen & militärische Eskalation",
+    "summary": "Vom historischen Förderer zum direkten Konfliktgegner: TTP-Terror und Grenzkämpfe haben Handel und Vertrauen kollabieren lassen.",
+    "keyInterests": [
+      "Bekämpfung der TTP (Pakistanische Taliban)",
+      "Sicherung der Durand-Linie",
+      "Massenrückführung von Geflüchteten",
+      "Schutz des CPEC-Korridors"
+    ],
+    "hardFacts": [
+      {
+        "year": "2023–2025",
+        "text": "Massenabschiebungen Hunderttausender Afghanen und wiederholte Schließungen der Grenzübergänge Torkham und Spin Boldak bringen den bilateralen Handel weitgehend zum Erliegen.",
+        "source": "UNHCR / Weltbank",
+        "sourceUrl": "https://www.unhcr.org/countries/afghanistan"
+      },
+      {
+        "year": "2025–2026",
+        "text": "Der Streit über Rückzugsräume der pakistanischen Taliban (TTP) eskaliert zu grenzüberschreitenden Luftschlägen und offenen Gefechten entlang der Durand-Linie.",
+        "source": "Middle East Institute / ICPS",
+        "sourceUrl": "https://www.mei.edu/regions/afghanistan"
+      },
+      {
+        "year": "2025–2026",
+        "text": "Pakistans traditionell dominanter Anteil am afghanischen Import-Transit bricht nahezu vollständig ein, während Zentralasien (~48 %) und Iran (~46 %) übernehmen.",
+        "source": "Weltbank",
+        "sourceUrl": "https://www.worldbank.org/en/country/afghanistan"
+      }
+    ],
+    "contradiction": "Ermöglichte den Aufstieg der afghanischen Taliban über Jahrzehnte als strategische Tiefe – befindet sich heute jedoch in einer schweren Sicherheitskrise mit Kabul, ohne selbst jemals Druck für Frauen- oder Menschenrechte auszuüben.",
+    "prClaim": "„Schutz vor grenzüberschreitendem TTP-Terror.“",
+    "hardReality": "Zog die Taliban jahrzehntelang groß, führt nun Grenzkämpfe und verdrängt Geflüchtete."
+  },
+  {
+    "id": "eu-germany",
+    "name": "EU / Deutschland",
+    "shortName": "EU / DE",
+    "isoCode": "EU",
+    "category": "west",
+    "cooperationScore": 3.0,
+    "humanRightsScore": 7.9,
+    "scores2021": {
+      "cooperationScore": 1.1,
+      "humanRightsScore": 8.8
+    },
+    "subScores": {
+      "diplomacy": 2.4,
+      "trade": 2.6,
+      "security": 4.0,
+      "sanctions": 8.2,
+      "nonRecognition": 8.5,
+      "womensRightsPressure": 7.0
+    },
+    "labelPlacement": "right",
+    "diplomaticStatus": "Keine Anerkennung / Sanktionen & technische Kontakte",
+    "summary": "Hält an Nicht-Anerkennung und Sanktionen gegen Gender-Apartheid fest – öffnet aber über Abschiebungs- und Konsularkontakte pragmatische Kanäle.",
+    "keyInterests": [
+      "Frauen- & Menschenrechte (Gender-Apartheid)",
+      "Migrations- & Abschiebungspolitik",
+      "Terrorprävention",
+      "Humanitäre Hilfe über UN/NGOs"
+    ],
+    "hardFacts": [
+      {
+        "year": "2021–2026",
+        "text": "EU und Deutschland verweigern die diplomatische Anerkennung, frieren staatliche Entwicklungshilfe ein und halten Sanktionen gegen Taliban-Verantwortliche für Frauenrechtsverletzungen aufrecht.",
+        "source": "Rat der EU / Auswärtiges Amt",
+        "sourceUrl": "https://www.consilium.europa.eu"
+      },
+      {
+        "year": "2024–2026",
+        "text": "Deutschland nimmt ab August 2024 als erster EU-Staat Abschiebeflüge nach Afghanistan wieder auf und lässt technische Konsularabsprachen mit Taliban-Vertretern zur Passbeschaffung zu.",
+        "source": "ECRE / KabulNow",
+        "sourceUrl": "https://ecre.org"
+      },
+      {
+        "year": "2025–2026",
+        "text": "Mehrere EU-Mitgliedstaaten drängen auf eine koordinierte Rückführungspolitik – begleitet von scharfer Kritik durch UN-Menschenrechtsexperten und Amnesty International.",
+        "source": "OHCHR / Amnesty International",
+        "sourceUrl": "https://www.ohchr.org/en/countries/afghanistan"
+      }
+    ],
+    "contradiction": "Verurteilt die „Gender-Apartheid“ unmissverständlich und lehnt offizielle Beziehungen ab – untergräbt die eigene Isolationslinie aber teilweise durch innenpolitisch motivierte Abschiebedeals und konsularische Kontakte.",
+    "prClaim": "„Klare Kante gegen Gender-Apartheid.“",
+    "hardReality": "Zahlt UN-Nothilfe, öffnet aber via Abschiebeflüge und Konsulaten selbst erste Kanäle."
+  },
+  {
+    "id": "usa",
+    "name": "USA",
+    "shortName": "USA",
+    "isoCode": "US",
+    "category": "west",
+    "cooperationScore": 1.5,
+    "humanRightsScore": 9.0,
+    "scores2021": {
+      "cooperationScore": 1.2,
+      "humanRightsScore": 9.2
+    },
+    "subScores": {
+      "diplomacy": 1.2,
+      "trade": 0.6,
+      "security": 2.7,
+      "sanctions": 9.5,
+      "nonRecognition": 9.4,
+      "womensRightsPressure": 8.1
+    },
+    "labelPlacement": "right",
+    "diplomaticStatus": "Keine Anerkennung / Finanzsanktionen & eingefrorene Reserven",
+    "summary": "Stärkster Sanktions- und Finanzdruck – doch ohne regionale Geschlossenheit verpufft die Hebelwirkung zunehmend.",
+    "keyInterests": [
+      "Terrorabwehr (Over-the-Horizon)",
+      "Finanzsanktionen & Zentralbankreserven",
+      "Frauenrechte & Bildungszugang",
+      "Freilassung von US-Bürgern"
+    ],
+    "hardFacts": [
+      {
+        "year": "2021–2026",
+        "text": "Rund 7 Mrd. USD der afghanischen Zentralbankreserven bleiben eingefroren; 3,5 Mrd. USD liegen im Schweizer „Afghan Fund“ ohne direkten Zugriff der Taliban.",
+        "source": "US-Finanzministerium",
+        "sourceUrl": "https://home.treasury.gov"
+      },
+      {
+        "year": "2001–2021",
+        "text": "Nach über 145 Mrd. USD an US-Mitteln für den zivilen Wiederaufbau beschränkt sich Washington heute auf humanitäre Hilfe über UN-Organisationen bei strikter politischer Isolation.",
+        "source": "SIGAR",
+        "sourceUrl": "https://www.sigar.mil"
+      },
+      {
+        "year": "2024–2026",
+        "text": "Gespräche bleiben auf das Doha-Format, Terrorismusabwehr und Gefangenenaustausche begrenzt; weitreichende Sanktionen und Reiseverbote bestehen fort.",
+        "source": "US-Außenministerium",
+        "sourceUrl": "https://www.state.gov"
+      }
+    ],
+    "contradiction": "Fährt die härteste Sanktions- und Menschenrechtslinie gegen Kabul – muss aber zusehen, wie regionale Nachbarn und Großmächte das wirtschaftliche Druckmittel durch neue Handelskorridore systematisch aushebeln.",
+    "prClaim": "„Maximaler Druck für Menschenrechte & Sicherheit.“",
+    "hardReality": "Friert 7 Mrd. $ ein, verliert aber Hebelkraft, weil Nachbarn die Sanktionen umgehen."
+  }
+]

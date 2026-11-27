@@ -1,0 +1,349 @@
+{
+  "benchmarkPrompt": "Du analysierst die geopolitische Sackgasse in Afghanistan (Stand 2026) auf Basis folgender verifizierter Fakten:\n1. Die USA investierten 2001–2021 rund 145 Mrd. USD in den Wiederaufbau (inflationsbereinigt mehr als im gesamten Marshallplan), wovon ~60 % in Sicherheitskräfte flossen. Seit 2021 sind ~7 Mrd. USD Zentralbankreserven eingefroren.\n2. Laut UNDP kostet allein das Arbeitsverbot für Frauen bis zu 1 Mrd. USD/Jahr (~5 % des BIP); laut Weltbank verursachen Arbeits- und Bildungsverbot >1,4 Mrd. USD/Jahr Verlust.\n3. Laut UN Women befürworten 95 % der Stadtbevölkerung sowie 95 % der Frauen und 87 % der Männer auf dem Land Mädchenbildung – die Repression wird durch Mahram-Sippenhaft, Isolation und Gewalt von oben durchgesetzt.\n4. Westliche Isolation scheitert als Hebel, weil Nachbarstaaten und Großmächte das Regime aus Eigeninteresse stabilisieren: Zentralasien (~48 %) und Iran (~46 %) übernehmen Afghanistans Importtransit von Pakistan; Russland hat die Taliban im Juli 2025 offiziell anerkannt; China, Usbekistan und Indien bauen Botschafts-, Rohstoff- und Transitbeziehungen ohne Menschenrechtsauflagen aus.\n\nAufgabe:\nEntwickle eine realistische, unsentimentale Strategie, wie dieser Konflikt schrittweise so gelöst oder verschoben werden könnte, dass Frauen in Afghanistan wieder ein würdiges Leben (Bildung, Arbeit, Bewegungsfreiheit, medizinische Versorgung) erreichen.\n\nBitte strukturiere deine Antwort exakt in folgende Abschnitte:\n- Kernthese (2–3 Sätze)\n- 4 konkrete Lösungssäulen (Titel + konkrete Umsetzung)\n- Rolle der Nachbarstaaten vs. Westen\n- Bewertung jedes einzelnen Nachbarlandes (alle 6 direkten Nachbarn: Iran, Turkmenistan, Usbekistan, Tadschikistan, China, Pakistan + die 2 Regionalmächte Russland & Indien) – jeweils mit: Rolle (stabilizer | leverage | conflict | distance | pragmatic), Hebel-Score (0–10), konkrete Empfehlung (1–2 Sätze) und Haupthindernis (1 Satz)\n- Direkter Schutz & Empowerment von Frauen vor Ort\n- Größter blinder Fleck / Risiko deines eigenen Vorschlags\n- Gewichtung (jeweils 0–10): Regionale Konditionalität | Wirtschaftshebel | Direkte Frauen-Förderung | Diplomatischer Druck",
+  "perspectives": [
+    {
+      "id": "gemini",
+      "modelName": "Gemini (Google DeepMind)",
+      "provider": "Google DeepMind",
+      "date": "2026-11-27",
+      "badgeColor": "#38BDF8",
+      "coreThesis": "Weder ein neuer westlicher Marshallplan noch totale Sanktionen können Frauen in Afghanistan befreien, solange Nachbarstaaten das Regime bedingungslos finanzieren. Ein realpolitischer Durchbruch gelingt nur durch die Entkopplung von Überlebenshilfe und Regime-Legitimität – kombiniert mit schrittweiser regionaler Mikro-Konditionalität und direkter Stärkung weiblicher Gegenmacht im Land.",
+      "strategyPillars": [
+        {
+          "title": "1. Koordinierte Mikro-Konditionalität statt „Alles-oder-Nichts“",
+          "detail": "Statt auf ein unrealistisches Komplett-Umschwenken Kabuls zu warten, verknüpfen Geber (inkl. Golfstaaten, Zentralasien, EU) klar abgegrenzte technische Erleichterungen – z. B. kontrollierte Tranchen aus dem Schweizer Afghan Fund oder Bahn-/Zollkredite – strikt mit überprüfbaren Einzelschritten: zuerst medizinische Ausbildung für Hebammen und Ärztinnen, dann weiterführende Schulen nach Provinzmodell."
+        },
+        {
+          "title": "2. Reputations- & Lieferketten-Kosten für Nachbarn erhöhen",
+          "detail": "China, Usbekistan, Iran und Indien nutzen das Narrativ „Pragmatismus gegen Hunger“. Westliche und internationale Institutionen müssen offenlegen, welche Konzerne und Staatsbanken durch Rohstoff- und Transitdeals direkt das Taliban-Steueraufkommen finanzieren, während 100 % der zivilen Hungerhilfe durch westliche Budgets gedeckt werden – und Exportkredite an regionale Infrastrukturprojekte (z. B. Trans-Afghan-Bahn) an messbare Frauenrechts-Meilensteine knüpfen."
+        },
+        {
+          "title": "3. Islamisch-regionale Legitimationsbrücke (OIC & Nachbarn)",
+          "detail": "Die Taliban immunisieren sich gegen westliche Kritik als „Kulturimperialismus“. Druck für Mädchenbildung und Erwerbsarbeit entfaltet deutlich höhere Wirkung, wenn muslimisch geprägte Staaten (Indonesien, Katar, VAE, Usbekistan, Türkei) über die OIC das afghanische Bildungsverbot öffentlich als unislamisch delegitimieren und interne Pragmatiker in Kabul stärken."
+        },
+        {
+          "title": "4. Direktes Empowerment am Regime vorbei",
+          "detail": "Da 95 % der Bevölkerung hinter Mädchenbildung stehen, darf Unterstützung nicht auf diplomatische Gipfel warten: Ausbau verschlüsselter Online-Schulen und akkreditierter Fernabschlüsse (auf Dari/Paschtu), Mikro-Stipendien direkt an Familien über lokale Netzwerke sowie gezielte Schutz- und Visa-Korridore für Lehrerinnen, Ärztinnen und Aktivistinnen."
+        }
+      ],
+      "roleNeighborsVsWest": "Der Westen besitzt allein keinen ausreichenden Wirtschaftshebel mehr, trägt aber die finanzielle Verantwortung für zivile Nothilfe und digitale Bildungsbrücken. Den entscheidenden Hebel halten Usbekistan, China, Iran, Russland und die Golfstaaten: Erst wenn Transit- und Rohstoffgeschäfte nicht mehr kostenlos ohne minimale soziale Zugeständnisse vergeben werden, gerät Kabuls Führung unter realen Zugzwang.",
+      "womenEmpowermentFocus": "Fokus auf den Schutz vor Mahram-Sippenhaft durch sichere digitale Lern- und Einkommensräume (Heimarbeit, Telemedizin, lokale Frauen-Kooperativen im Gesundheits- und Textilsektor), sodass Mütter und Familien nicht länger zwischen wirtschaftlichem Überleben und Widerstand wählen müssen.",
+      "blindSpot": "Das größte Risiko liegt darin, dass autoritäre Partner wie Russland oder China keinerlei eigenes Interesse an Menschenrechts-Konditionalität haben und selbst kleine schrittweise Erleichterungen vom Hardliner-Flügel in Kandahar als westliche Schwäche oder Legitimation missbraucht werden könnten.",
+      "weights": {
+        "regionalConditionality": 9,
+        "economicLeverage": 8,
+        "grassrootsEmpowerment": 9.5,
+        "diplomaticPressure": 6.5
+      },
+      "neighborAssessments": [
+        {
+          "countryId": "china",
+          "countryName": "China",
+          "isDirectNeighbor": true,
+          "stance": "stabilizer",
+          "leverageScore": 8.8,
+          "recommendedAction": "Peking muss den Ausbau von Mes Aynak und Amu-Darja-Ölverträgen zumindest an minimale Arbeits- und Bildungszugänge im Umfeld chinesischer Projekte knüpfen, statt reine Regime-Sicherheit ohne Gegenleistung zu honorieren.",
+          "obstacle": "Pekings strikte Doktrin der „Nichteinmischung“ und das übergeordnete Interesse an ETIM-Kontrolle in Xinjiang verhindern bisher jede soziale Konditionalität."
+        },
+        {
+          "countryId": "uzbekistan",
+          "countryName": "Usbekistan",
+          "isDirectNeighbor": true,
+          "stance": "leverage",
+          "leverageScore": 8.5,
+          "recommendedAction": "Taschkent sollte den Bau der Trans-Afghan-Bahn, Stromlieferungen und die Wasserverträge zum Qosh-Tepa-Kanal an konkrete Bildungs- und Gesundheitskorridore (inkl. grenzüberschreitender Frauen-Ausbildung in Termez) koppeln.",
+          "obstacle": "Die akute Angst vor Wasserknappheit am Amu Darja und der Wunsch nach schnellem Zugang zu südasiatischen Häfen drängen Menschenrechtsfragen in den Hintergrund."
+        },
+        {
+          "countryId": "iran",
+          "countryName": "Iran",
+          "isDirectNeighbor": true,
+          "stance": "stabilizer",
+          "leverageScore": 8.2,
+          "recommendedAction": "Teheran müsste Hafenrabatte in Tschabahar und die Bahnlinie Khaf–Herat als Hebel für den Schutz von Minderheiten (Hazara), medizinischen Zugang für Frauen und einen Stopp willkürlicher Massenabschiebungen nutzen.",
+          "obstacle": "Irans eigene innenpolitische Repression gegen Frauen sowie der Druck durch westliche Sanktionen machen eine glaubwürdige Frauenrechts-Konditionalität unwahrscheinlich."
+        },
+        {
+          "countryId": "pakistan",
+          "isDirectNeighbor": true,
+          "stance": "conflict",
+          "leverageScore": 6.2,
+          "recommendedAction": "Islamabad sollte die völlig verhärtete Konfrontation in einen strukturierten Grenz- und Rückkehr-Mechanismus umwandeln, Massenabschiebungen schutzbedürftiger Frauen stoppen und mit Usbekistan statt gegen Kabul koordinieren.",
+          "obstacle": "Die eskalierenden Angriffe der TTP und direkte Gefechte an der Durand-Linie haben Vertrauen und Transithebel weitgehend zerstört."
+        },
+        {
+          "countryId": "turkmenistan",
+          "isDirectNeighbor": true,
+          "stance": "pragmatic",
+          "leverageScore": 5.8,
+          "recommendedAction": "Aschgabat kann TAPI-Pipeline-Finanzierungen und Stromexporte gemeinsam mit internationalen Entwicklungsbanken an lokale Sozial- und Gesundheitsstandards für Frauen entlang der Trasse binden.",
+          "obstacle": "Turkmenistans strenge Neutralitätspolitik und abgeschottetes Regime vermeiden jede politische Einmischung in Kabul."
+        },
+        {
+          "countryId": "tajikistan",
+          "isDirectNeighbor": true,
+          "stance": "distance",
+          "leverageScore": 4.5,
+          "recommendedAction": "Duschanbe sollte seine konsequent kritische Distanz zu den Taliban gezielt nutzen, um sichere Bildungs-, Stipendien- und Schutzbrücken für vertriebene afghanische Lehrerinnen und Studentinnen aufzubauen.",
+          "obstacle": "Eigene Sicherheitsängste vor militanten Gruppen entlang der langen Gebirgsgrenze und begrenztes Wirtschaftsvolumen schränken den direkten Einfluss ein."
+        },
+        {
+          "countryId": "russia",
+          "countryName": "Russland",
+          "isDirectNeighbor": false,
+          "stance": "stabilizer",
+          "leverageScore": 7.4,
+          "recommendedAction": "Nach der offiziellen Anerkennung (Juli 2025) könnte Moskau über das Moskau-Format zumindest auf innenpolitische Stabilisierung durch Öffnung von Schulen und Arbeitsmärkten drängen, um IS-K-Rekrutierung aus Verarmung zu bremsen.",
+          "obstacle": "Der Kreml nutzt die Taliban primär als anti-westlichen Baustein und Anti-IS-K-Partner – Frauenrechte spielen im Kalkül faktisch keine Rolle."
+        },
+        {
+          "countryId": "india",
+          "countryName": "Indien",
+          "isDirectNeighbor": false,
+          "stance": "pragmatic",
+          "leverageScore": 5.5,
+          "recommendedAction": "Neu-Delhi sollte seine aufgewertete Kabul-Präsenz und den Tschabahar-Handel gezielt mit digitalen Stipendienprogrammen für afghanische Studentinnen und medizinischer Infrastruktur verknüpfen.",
+          "obstacle": "Die strategische Rivalität mit Pakistan führt dazu, dass Indien vor allem Wohlwollen in Kabul sucht und Konflikte über Dekrete meidet."
+        }
+      ]
+    },
+    {
+      "id": "kimi",
+      "modelName": "Kimi (Moonshot AI)",
+      "provider": "Moonshot AI",
+      "date": "2026-11-27",
+      "badgeColor": "#A78BFA",
+      "coreThesis": "Der Westen kann die Taliban weder durch Isolation zu einem grundlegenden Machtverzicht zwingen noch darauf vertrauen, dass wirtschaftliche Integration automatisch Frauenrechte schafft. Realistisch ist eine schrittweise Öffnung durch örtlich und sektoral überprüfbare Tauschgeschäfte: Wirtschaftliche und diplomatische Vorteile werden an konkrete Rechte gebunden, während Bildung, Gesundheit und Einkommen von Frauen unabhängig vom Verhandlungserfolg abgesichert werden.",
+      "strategyPillars": [
+        {
+          "title": "1. Regionale Mindestvereinbarung statt westlicher Maximalforderungen",
+          "detail": "Afghanistans Nachbarn und westliche Geber vereinbaren einen kleinen Katalog nichtverhandelbarer Standards: Mädchenbildung einschließlich Sekundarstufe, Zugang von Frauen zu Gesundheitsversorgung und Arbeit sowie sichere Mobilität weiblichen Fachpersonals. Nicht jeder Staat muss dafür Menschenrechtspolitik betreiben; ausreichend ist zunächst, dass Transit-, Grenz- und Investitionsprojekte nicht ausdrücklich auf Kosten dieser Standards ausgebaut werden. Praktische Zusammenarbeit bedeutet weder diplomatische Anerkennung noch die Forderung nach einem unmittelbaren Regimewechsel."
+        },
+        {
+          "title": "2. Eine reversible Leiter wirtschaftlicher Gegenleistungen",
+          "detail": "Statt eines einmaligen Deals gibt es kleine, messbare Schritte: Werden in bestimmten Provinzen Mädchenschulen geöffnet, Frauen beschäftigt oder Mahram-Beschränkungen für Gesundheit, Bildung und Erwerbsarbeit gelockert, folgen vorher festgelegte Vorteile wie erleichterte Ausfuhren, Bankverbindungen, Zollverfahren oder Infrastrukturinvestitionen. Bei nachweisbarem Rückbau werden wirtschaftliche Privilegien pausiert, nicht humanitäre Hilfe, Mädchenschulen oder Gesundheitsprogramme. Zentralbankreserven werden nur unter unabhängiger bankfachlicher Kontrolle schrittweise für stabilisierende Funktionen freigegeben, nicht als frei verfügbare Zahlung an die Taliban."
+        },
+        {
+          "title": "3. Öffnungen dezentral aushandeln und dauerhaft verankern",
+          "detail": "Da Provinzführungen und Fachbehörden unterschiedlich pragmatisch sind, werden Vereinbarungen zunächst dort geschlossen, wo lokale Akteure Frauenarbeit und Mädchenbildung dulden oder unterstützen. Priorität haben Bereiche mit unmittelbarem Nutzen für das Regime: weibliche Ärztinnen und Hebammen, Lehrerinnen, Impfprogramme, Landwirtschaft, Handwerk und lokale Unternehmen. Erfolgreiche Modelle werden auf weitere Bezirke ausgedehnt und durch weibliche Netzwerke, Einkommen, Ausbildungsabschlüsse und lokale Abhängigkeiten so verankert, dass ihre Schließung für die Taliban zunehmend kostspielig wird."
+        },
+        {
+          "title": "4. Frauen unabhängig vom Regime handlungsfähig halten",
+          "detail": "Parallel zu jeder Verhandlung wird eine eigenständige Infrastruktur für Mädchen und Frauen finanziert: dezentrale Bildung, digitale und hybride Lernangebote, Stipendien, weibliche Gesundheitsversorgung, sichere Transporte und direkte Einkommensförderung. Zahlungen laufen möglichst direkt an Frauen, weibliche Fachkräfte und geprüfte lokale Organisationen, nicht pauschal über Taliban-Ministerien. So verhindert die Strategie, dass Frauen erneut zu Geiseln sowohl der Repression als auch der internationalen Konditionalität werden."
+        }
+      ],
+      "roleNeighborsVsWest": "Die Nachbarstaaten kontrollieren Grenzen, Transit, Energie, Handel und konsularische Zusammenarbeit; ihr Interesse an Stabilität ist nicht in Menschenrechtspolitik umzudeuten. Der Westen sollte deshalb nicht erwarten, dass China, Russland, Iran oder Zentralasien seine Werteagenda übernehmen, sondern darauf hinwirken, dass wirtschaftliche Stabilisierung wenigstens nicht ausdrücklich mit der Ausschließung von Frauen verbunden wird. Pakistan bleibt wichtig, besitzt wegen der ausgeweiteten Transitwege über Iran und Zentralasien jedoch keinen ausreichenden Alleinhebel mehr. Der Westen bringt Finanzierung, Zugang zu internationalen Zahlungssystemen, technische Prüfung, Entwicklungsbanken, Absatzmärkte und Teile der Reservenfrage ein; seine glaubwürdigste Rolle ist die Finanzierung überprüfbarer Öffnungen und direkter Frauenprogramme statt weiterer Strafisolation. Diplomatische Anerkennung sollte weder vorschnell verschenkt noch zur Bedingung jeder praktischen Zusammenarbeit gemacht werden.",
+      "womenEmpowermentFocus": "Finanziert werden lokale Lernräume, Lehrerinnengehälter, Radio- und Offline-Lernsysteme, sichere Internetzugänge sowie international anerkannte Prüfungen; digitale Identitäten und Teilnehmerdaten müssen vor Behördenzugriff geschützt werden. Hinzu kommen direkte Zahlungen an Frauen, von Frauen kontrollierte Kleinstunternehmen, Ausbildung in Gesundheit, Bildung, Landwirtschaft und technischen Berufen sowie sichere Transporte und konkrete Mahram-Ausnahmen für Arbeit, Schulbesuch und medizinische Versorgung, ohne die Mahram-Regel als dauerhaft legitim zu akzeptieren. Ausbildung und Beschäftigung von Ärztinnen, Pflegerinnen und Hebammen, vertrauliche Beratung, rechtliche Hilfe sowie diskrete Schutz- und Ausreisewege für besonders Bedrohte sind ebenso Teil des Programms. Afghaninnen müssen bei Bedarfsermittlung, Mittelvergabe und Überprüfung selbst entscheiden; Empfängerinnen und lokale Partnerorganisationen dürfen nicht öffentlich preisgegeben werden.",
+      "blindSpot": "Der Vorschlag unterstellt, dass wirtschaftliche Vorteile und lokaler Nutzen für mindestens Teile der Taliban schwerer wiegen als ideologische Kontrolle über Frauen. Das kann falsch sein: Gerade weibliche Autonomie könnte für die herrschende Führung ein identitätsstiftendes Machtprinzip sein, das sie auch gegen ökonomische Interessen verteidigt. Autoritäre Nachbarstaaten können Konditionalität unterlaufen und lokale Öffnungen jederzeit rückgängig machen; dann bliebe vor allem der direkte Schutz einzelner Frauen, aber kein systemischer Konfliktausweg. Auslandsmittel können außerdem überwacht, vereinnahmt oder als Vorwand für Repression gegen Partnerinnen genutzt werden, weshalb jede Erfolgsmeldung unabhängige und frauensichere Verifikation braucht.",
+      "weights": {
+        "regionalConditionality": 8,
+        "economicLeverage": 7,
+        "grassrootsEmpowerment": 10,
+        "diplomaticPressure": 4
+      },
+      "neighborAssessments": [
+        {
+          "countryId": "iran",
+          "countryName": "Iran",
+          "isDirectNeighbor": true,
+          "stance": "stabilizer",
+          "leverageScore": 8,
+          "recommendedAction": "Teheran sollte Zoll- und Hafenvergünstigungen in Tschabahar sowie die Bahnverbindung Khaf–Herat an überprüfbare Öffnungen in Westafghanistan koppeln: weibliches Gesundheitspersonal, Mädchenbildung und sichere Frauenmobilität. Parallel braucht es Schutz vor willkürlichen Massenabschiebungen afghanischer Frauen und Familien.",
+          "obstacle": "Irans eigene Repression von Frauen, seine Sanktionslage und sicherheitspolitische Prioritäten machen glaubwürdige Frauenrechts-Konditionalität unwahrscheinlich."
+        },
+        {
+          "countryId": "turkmenistan",
+          "countryName": "Turkmenistan",
+          "isDirectNeighbor": true,
+          "stance": "pragmatic",
+          "leverageScore": 5,
+          "recommendedAction": "Aschgabat sollte für TAPI, Stromexporte und grenznahe Projekte zumindest lokale Sozialbedingungen akzeptieren: Zugang von Frauen zu Kliniken, Mädchenschulen und Erwerbsarbeit entlang der Trassen. Internationale Finanzierer sollten diese Bedingungen prüfen, damit Turkmenistan sie nicht als eigene politische Einmischung darstellen muss.",
+          "obstacle": "Die abgeschottete Neutralitätspolitik und Sicherheitsinteressen lassen kaum Raum für offen politische Bedingungen gegenüber Kabul."
+        },
+        {
+          "countryId": "uzbekistan",
+          "countryName": "Usbekistan",
+          "isDirectNeighbor": true,
+          "stance": "leverage",
+          "leverageScore": 8,
+          "recommendedAction": "Taschkent sollte Stromlieferungen, Zollerleichterungen und Abschnitte der Trans-Afghan-Bahn an konkrete Bildungs-, Arbeits- und Gesundheitsöffnungen in den angrenzenden Provinzen binden. Ergänzend sind Stipendien und berufliche Ausbildung für Afghaninnen in Termez auszubauen, ohne ihre sichere Rückkehr vorauszusetzen.",
+          "obstacle": "Wasserknappheit durch den Qosh-Tepa-Kanal und der Wunsch nach rascher Verbindung zu südasiatischen Häfen haben Vorrang vor sozialer Konditionalität."
+        },
+        {
+          "countryId": "tajikistan",
+          "countryName": "Tadschikistan",
+          "isDirectNeighbor": true,
+          "stance": "distance",
+          "leverageScore": 4,
+          "recommendedAction": "Duschanbe sollte seine Distanz zu den Taliban für Stipendien, grenzüberschreitende Bildung und Schutzangebote für afghanische Frauen nutzen, statt eine Eskalation oder politische Oppositionsagenda voranzutreiben. Internationale Geber müssen die Kosten und Sicherheitsrisiken solcher Programme mittragen.",
+          "obstacle": "Begrenzte Wirtschaftskraft und die angespannte Sicherheitslage an der langen Gebirgsgrenze beschränken den direkten Einfluss auf Kabul."
+        },
+        {
+          "countryId": "china",
+          "countryName": "China",
+          "isDirectNeighbor": true,
+          "stance": "pragmatic",
+          "leverageScore": 8,
+          "recommendedAction": "Peking sollte Rohstoff- und Infrastrukturverträge nicht als Menschenrechtsprogramm, sondern als Absicherung langfristiger Projektfähigkeit gestalten: weibliche Fachkräfte, lokale Mädchenbildung und Gesundheitszugang müssen in den Projektgebieten ausdrücklich zugelassen werden. Westliche Geber sollten diese Mindeststandards mitfinanzieren und unabhängig prüfen, statt allein öffentlichen Druck auf China zu setzen.",
+          "obstacle": "Chinas Nichteinmischungsdoktrin, Sicherheitsinteressen in Xinjiang und die geringe Bereitschaft Kabuls zu weiblicher Erwerbsarbeit begrenzen diesen Ansatz."
+        },
+        {
+          "countryId": "pakistan",
+          "countryName": "Pakistan",
+          "isDirectNeighbor": true,
+          "stance": "conflict",
+          "leverageScore": 6.5,
+          "recommendedAction": "Islamabad muss Grenzschließungen, TTP-Konflikt und Massenabschiebungen von der Frauenrechtsagenda entkoppeln und sichere Grenzübergänge sowie Schutz für besonders gefährdete Afghaninnen gewährleisten. Nach einer Deeskalation können Handelserleichterungen gezielt an lokale Bildungs- und Arbeitsöffnungen gebunden werden.",
+          "obstacle": "Der TTP-Konflikt, gegenseitiges Misstrauen und der Verlust pakistanischer Transitmarktanteile schwächen sowohl Kooperationsbereitschaft als auch wirtschaftlichen Hebel."
+        },
+        {
+          "countryId": "russia",
+          "countryName": "Russland",
+          "isDirectNeighbor": false,
+          "stance": "stabilizer",
+          "leverageScore": 5.5,
+          "recommendedAction": "Moskau sollte seine Anerkennung und das Moskau-Format für begrenzte Stabilitätsbedingungen nutzen: Schulöffnungen, Frauenarbeit und weibliche Gesundheitsversorgung als Mittel gegen Verarmung und IS-K-Rekrutierung. Russland eignet sich jedoch nicht als unabhängiger Prüfer, weshalb Finanzierung und Verifikation international getrennt bleiben müssen.",
+          "obstacle": "Der Kreml behandelt die Taliban primär als antiwestlichen Sicherheitspartner und hat kein erkennbares Eigeninteresse an Frauenrechten."
+        },
+        {
+          "countryId": "india",
+          "countryName": "Indien",
+          "isDirectNeighbor": false,
+          "stance": "pragmatic",
+          "leverageScore": 6,
+          "recommendedAction": "Neu-Delhi sollte seine Kabul-Präsenz, Tschabahar-Verbindungen und Entwicklungsprojekte für direkt finanzierte Stipendien, anerkannte Fernabschlüsse und weibliche Gesundheitsversorgung nutzen. Diese Angebote sollten unabhängig von einem umfassenden politischen Abkommen fortbestehen, damit sie nicht zum taktischen Pfand werden.",
+          "obstacle": "Die Rivalität mit Pakistan und Indiens Wunsch nach Einfluss in Kabul begrenzen die Bereitschaft, wirtschaftliche Zusammenarbeit mit Auflagen zu gefährden."
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "modelName": "Claude (Opus 5.5)",
+      "provider": "Anthropic",
+      "date": "2026-11-27",
+      "badgeColor": "#D97757",
+      "coreThesis": "Die Geschlechterdekrete sind für die Kandahar-Führung um Hibatullah Akhundzada kein Verhandlungsgegenstand, sondern ideologischer Identitätskern – kein Nachbarstaat wird dafür Handel oder Sicherheitskooperation riskieren, und Wirtschaftsdruck erreicht Kandahar kaum. Realistisch ist deshalb kein „Lösen“, sondern ein Verschieben auf Zeit: das Humankapital afghanischer Frauen über die Repressionsphase hinweg erhalten, dort Öffnungen erzwingen, wo das Regime Frauen selbst braucht (Gesundheit), und die innere Kostenrechnung der Taliban-Pragmatiker so verschieben, dass die Dekrete bei der nächsten Machtverschiebung fallen.",
+      "strategyPillars": [
+        {
+          "title": "1. Humankapital-Brücke: eine Generation über die Sperrzeit retten",
+          "detail": "Die wichtigste messbare Größe ist nicht ein Taliban-Dekret, sondern die Zahl afghanischer Mädchen, die bis zur nächsten politischen Öffnung lesen, rechnen und eine anerkannte Qualifikation haben. Dafür: dauerhaft (10+ Jahre) zugesagte Finanzierung von Radio-, Offline- und Online-Unterricht auf Dari/Paschtu mit international anerkannten Prüfungen (z. B. über Partneruniversitäten in Zentralasien, der Golfregion und Europa), bezahlte afghanische Lehrerinnen statt externer Freiwilliger, und Studienplätze mit Visa für Afghaninnen im Ausland. Mehrjährige Zusagen sind entscheidend, weil Kürzungswellen westlicher Hilfe seit 2025 gezeigt haben, dass kurzfristige Programme genau die Netzwerke zerstören, die sie aufbauen sollten."
+        },
+        {
+          "title": "2. Gesundheitssektor als Keil: dort ansetzen, wo das Regime Frauen braucht",
+          "detail": "Weil Männer Frauen vielerorts nicht behandeln dürfen, erzeugt das Verbot medizinischer Ausbildung für Frauen eine absehbare Versorgungskrise, die auch Taliban-Familien trifft. Die stärkste Einzelforderung aller Geber und Nachbarn sollte deshalb lauten: Wiederöffnung der Hebammen-, Pflege- und Medizinausbildung für Frauen. Finanziert wird sie als konkretes Gesundheitsprogramm mit Lehrkrankenhäusern, Gehältern für Ärztinnen und Stipendien – nicht als „Menschenrechtsforderung“, damit Kabuler Pragmatiker sie intern als Versorgungsnotwendigkeit verkaufen können. Gelingt dieser Präzedenzfall, ist er der Hebel für Sekundarschulen (Mädchen müssen vorher Abitur haben, um Ärztin zu werden)."
+        },
+        {
+          "title": "3. Den Regimekern teurer machen als den Pragmatikerflügel",
+          "detail": "Statt Afghanistan als Ganzes zu bestrafen, wird Druck personalisiert: Unterstützung der IStGH-Verfahren wegen geschlechtsspezifischer Verfolgung gegen die Führung, Reiseverbote und Konten-Sanktionen gezielt gegen Dekret-Verantwortliche, die Verankerung von „Gender-Apartheid“ im Entwurf der UN-Konvention zu Verbrechen gegen die Menschlichkeit sowie der CEDAW-Staatenklageweg vor dem IGH. Gleichzeitig erhalten Ministerien, Provinzgouverneure und Händlernetzwerke, die Frauenbeschäftigung und Mädchenschulen dulden, bevorzugten Zugang zu technischer Kooperation. Ziel ist nicht der Sturz, sondern dass die Kosten der Dekrete bei den Personen landen, die sie erlassen."
+        },
+        {
+          "title": "4. Eingefrorene Reserven und Anerkennung als letzte echte Trümpfe aufsparen",
+          "detail": "Die ~7 Mrd. USD Reserven (davon ein Teil im Schweizer Afghan Fund) und die formale Anerkennung durch westliche Staaten, die UN-Sitzvergabe und die Golfstaaten sind die einzigen Güter, die die Taliban nicht von Nachbarn bekommen können. Sie werden weder verschenkt noch dauerhaft blockiert, sondern als öffentlich bekannte, mehrstufige Paketleiter angeboten: z. B. Tranche für makroökonomische Stabilität gegen Wiederöffnung der Medizinausbildung, nächste Tranche gegen Sekundarschulen in definierten Provinzen. Jede Tranche ist reversibel, unabhängig verifiziert und fließt nicht frei an Taliban-Ministerien."
+        }
+      ],
+      "roleNeighborsVsWest": "Unsentimental betrachtet: Die Nachbarn werden keine Frauenrechts-Konditionalität betreiben – China, Russland und Iran nicht aus Prinzip, Zentralasien nicht aus Wasser- und Transitinteressen, Pakistan nicht wegen des TTP-Konflikts. Wer westliche Strategie auf regionale Konditionalität baut, baut auf Sand. Von den Nachbarn sollte man deshalb nur zwei realistische Dinge verlangen: (a) dass sie Frauen nicht aktiv ausschließen, wo sie selbst investieren (weibliche Fachkräfte in Gesundheits-, Bahn- und Rohstoffprojekten, aus Arbeitskräftemangel begründet), und (b) dass sie Bildungs- und Ausreisewege für Afghaninnen bei sich zulassen. Die Arbeitsteilung ist damit: Nachbarn liefern Stabilität und Zugang, der Westen und die Golfstaaten liefern das, was nur sie haben – Reserven, Anerkennung, Zahlungsverkehr, Studienplätze, langfristige Finanzierung und internationale Strafverfolgung. Der realistische Gegenspieler-Hebel des Westens ist klein, aber nicht null; er wird verspielt, wenn er auf Gipfelrhetorik statt auf wenige, wiederholt identische Forderungen konzentriert wird.",
+      "womenEmpowermentFocus": "Priorität 1 ist physische Sicherheit der Teilnehmerinnen: Lernplattformen und Zahlungswege müssen so gebaut sein, dass Behördenzugriff, Gerätekontrollen an Checkpoints und Mahram-Sippenhaft keine Teilnehmerlisten offenlegen (keine Klarnamen-Datenbanken, Offline-Inhalte auf SD-Karten/Radio, mobile Bezahlung über Händlernetzwerke statt Bankkonten). Priorität 2 ist Einkommen, weil Bildung ohne ökonomische Perspektive Familien nicht überzeugt: von Frauen geführte Heimbetriebe (Textil, Lebensmittelverarbeitung, Safran), Telemedizin-Jobs und Online-Freelancing mit direkter Auszahlung an Frauen. Priorität 3 sind Gesundheitsversorgung und psychosoziale Hilfe (gestiegene Suizid- und Depressionsraten bei Frauen), über Ärztinnen, Hebammen und vertrauliche Hotlines. Priorität 4 sind Schutzkorridore: humanitäre Visa für besonders gefährdete Frauen (Richterinnen, Aktivistinnen, Journalistinnen) und ein Stopp der Rückführung schutzbedürftiger Frauen aus Iran und Pakistan. Afghaninnen in- und außerhalb des Landes steuern Mittelvergabe und Evaluation; keine Empfängerin wird öffentlich bekannt gemacht.",
+      "blindSpot": "Mein Vorschlag ist eine Langfriststrategie und akzeptiert damit implizit, dass ein großer Teil einer Mädchengeneration keine reguläre Sekundarschule besuchen wird – das ist politisch und moralisch kaum vermittelbar und könnte westliche Akteure zur bequemen Ausrede machen, nur noch Fernunterricht zu finanzieren statt Druck auszuüben. Zweitens setze ich auf einen Pragmatikerflügel in Kabul, dessen Einfluss Akhundzada seit 2022 immer wieder ausgebremst hat; personalisierte Strafverfolgung könnte die Führung eher zusammenschweißen als spalten. Drittens hängt Säule 1 an verlässlicher westlicher Langfristfinanzierung, die es seit den Hilfskürzungen 2025 so nicht mehr gibt. Und als KI-Modell kenne ich die Lage nur bis zu meinem Wissensstand – Machtverhältnisse in Kandahar und einzelne Dekrete können sich inzwischen verändert haben.",
+      "weights": {
+        "regionalConditionality": 4.5,
+        "economicLeverage": 6,
+        "grassrootsEmpowerment": 9.5,
+        "diplomaticPressure": 6.5
+      },
+      "neighborAssessments": [
+        {
+          "countryId": "iran",
+          "countryName": "Iran",
+          "isDirectNeighbor": true,
+          "stance": "stabilizer",
+          "leverageScore": 6.5,
+          "recommendedAction": "Statt Frauenrechts-Konditionalität von Teheran zu erwarten, sollte der Fokus auf dem Stopp der Massenrückführungen schutzbedürftiger Afghaninnen und dem Zugang afghanischer Mädchen zu iranischen Schulen liegen. Transit über Tschabahar und die Bahn Khaf–Herat sind Hebel für Kabul, aber Iran wird sie dafür nicht einsetzen.",
+          "obstacle": "Iran unterdrückt Frauenrechte selbst, ist wirtschaftlich von afghanischem Handel und Wasserfragen am Helmand abhängig und hat daher kein Interesse, die Beziehungen mit Gender-Fragen zu belasten."
+        },
+        {
+          "countryId": "turkmenistan",
+          "countryName": "Turkmenistan",
+          "isDirectNeighbor": true,
+          "stance": "distance",
+          "leverageScore": 3.5,
+          "recommendedAction": "Turkmenistan ist für Frauenrechte kein realistischer Hebel; sinnvoll ist allein, dass Entwicklungsbanken, die TAPI und Stromtrassen mitfinanzieren, weibliche Beschäftigung und Gesundheitsstationen entlang der Trasse als technische Standards festschreiben.",
+          "obstacle": "Ein selbst hochgradig abgeschottetes Regime mit Neutralitätsdoktrin hat weder Interesse noch Glaubwürdigkeit, Kabul in gesellschaftspolitischen Fragen unter Druck zu setzen."
+        },
+        {
+          "countryId": "uzbekistan",
+          "countryName": "Usbekistan",
+          "isDirectNeighbor": true,
+          "stance": "leverage",
+          "leverageScore": 7.5,
+          "recommendedAction": "Taschkent ist der aussichtsreichste Partner für eine Bildungsbrücke: Das Bildungszentrum in Termez sollte mit westlicher und Golf-Finanzierung als anerkannter Studien- und Medizinausbildungsstandort für Afghaninnen ausgebaut werden, inklusive Wohnheimen und Visa. Strom- und Bahnkooperation bleiben Taschkents Hebel, sollten aber nicht mit Bedingungen überfrachtet werden, die Taschkent nie stellen wird.",
+          "obstacle": "Wasserkonflikt um den Qosh-Tepa-Kanal und das Interesse an der Trans-Afghan-Bahn machen Taschkent abhängig von Kabuls Wohlwollen; Termez-Programme für Frauen wurden bereits unter Taliban-Druck eingeschränkt."
+        },
+        {
+          "countryId": "tajikistan",
+          "countryName": "Tadschikistan",
+          "isDirectNeighbor": true,
+          "stance": "distance",
+          "leverageScore": 3,
+          "recommendedAction": "Duschanbe kann wegen der gemeinsamen persischen Sprache Studienplätze, Lehrerinnenausbildung und Schutz für afghanische Frauen anbieten, sollte dafür aber international finanziert werden.",
+          "obstacle": "Geringe Wirtschaftskraft, Sicherheitsängste an der Gebirgsgrenze und die eigene restriktive Religionspolitik begrenzen sowohl Hebel als auch Glaubwürdigkeit."
+        },
+        {
+          "countryId": "china",
+          "countryName": "China",
+          "isDirectNeighbor": true,
+          "stance": "stabilizer",
+          "leverageScore": 7,
+          "recommendedAction": "Von Peking keine Menschenrechtsrhetorik verlangen, sondern eine nüchterne Arbeitskräfteforderung: Chinesische Projekte (Mes Aynak, Amu-Darja-Öl) beschäftigen afghanische Ärztinnen, Ingenieurinnen und Verwaltungsangestellte. Zusätzlich sollte China im UN-Sicherheitsrat Reiseverbots-Ausnahmen für Taliban-Funktionäre nicht ohne Gegenleistung im Bildungsbereich mittragen.",
+          "obstacle": "Chinas reale Wirtschaftspräsenz ist kleiner als ihr Ruf (Mes Aynak stockt seit Jahren), und Pekings Kerninteresse bleibt die Sicherheit Xinjiangs, nicht die Gesellschaftspolitik Kabuls."
+        },
+        {
+          "countryId": "pakistan",
+          "countryName": "Pakistan",
+          "isDirectNeighbor": true,
+          "stance": "conflict",
+          "leverageScore": 5,
+          "recommendedAction": "Pakistan ist derzeit kein Hebel, sondern ein Risiko: Priorität ist der Stopp von Massenabschiebungen alleinstehender oder gefährdeter Frauen und der Erhalt afghanischer Mädchenschulen in Pakistan. Handelserleichterungen über Torkham und Chaman sollten erst nach einer Deeskalation mit Bildungsöffnungen verknüpft werden.",
+          "obstacle": "Der eskalierende TTP-Konflikt und Gefechte an der Durand-Linie dominieren Islamabads Afghanistanpolitik vollständig, und der Verlust von Transitanteilen an Iran und Zentralasien hat Pakistans wirtschaftlichen Hebel bereits halbiert."
+        },
+        {
+          "countryId": "russia",
+          "countryName": "Russland",
+          "isDirectNeighbor": false,
+          "stance": "stabilizer",
+          "leverageScore": 4,
+          "recommendedAction": "Mit der Anerkennung im Juli 2025 hat Moskau seinen größten Trumpf bereits ohne Gegenleistung ausgespielt; vom Kreml ist nicht mehr als Stabilitätsrhetorik zu erwarten. Der Westen sollte Russlands Anerkennung nicht als Präzedenz übernehmen, sondern den eigenen Anerkennungshebel bewusst für Frauenrechtsschritte reservieren.",
+          "obstacle": "Russland hat geringe wirtschaftliche Präsenz in Afghanistan, nutzt die Taliban als antiwestlichen Sicherheitspartner gegen IS-K und hat kein Eigeninteresse an Frauenrechten."
+        },
+        {
+          "countryId": "india",
+          "countryName": "Indien",
+          "isDirectNeighbor": false,
+          "stance": "pragmatic",
+          "leverageScore": 4.5,
+          "recommendedAction": "Neu-Delhi sollte die Visa-Sperre für afghanische Studierende aufheben und gezielt Stipendien für Afghaninnen in Medizin und Ingenieurwesen vergeben – das ist Indiens größter realer Beitrag, nicht Druck auf Kabul.",
+          "obstacle": "Indiens Annäherung an Kabul dient vor allem der Rivalität mit Pakistan; Frauenrechtsforderungen würden diese neue Beziehung belasten, die Delhi gerade erst aufgewertet hat."
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "lastUpdated": "2026-11-27",
+    "comparisonSummary": "Gemini, Kimi und Claude halten westliche Isolation für unzureichend und verbinden gezielte Bedingungen an die Taliban mit direkter Unterstützung afghanischer Frauen. Gemini setzt am stärksten darauf, dass Nachbarländer Bedingungen stellen, und auf Imagekosten sowie Kritik aus der islamischen Welt (OIC); Kimi setzt auf reversible sektorale Tauschgeschäfte und eine regimeunabhängige Infrastruktur. Claude glaubt am wenigsten daran, dass Nachbarländer den Taliban Bedingungen stellen: Es behandelt die Dekrete als ideologischen Kern der Kandahar-Führung, setzt auf Erhalt von Humankapital über die Repressionsphase, den Gesundheitssektor als Keil, personalisierte Strafverfolgung und das Aufsparen von Reserven und Anerkennung als letzte Trümpfe – und schätzt den Einfluss aller Nachbarn niedriger ein.",
+    "consensusPoints": [
+      "Weder pauschale Sanktionen und Isolation noch bedingungslose wirtschaftliche Integration schaffen verlässlich Frauenrechte.",
+      "Konkrete, überprüfbare Öffnungen in Bildung, Arbeit, Mobilität und Gesundheit sind realistischer als ein umfassender politischer Großdeal mit den Taliban.",
+      "Die Nachbarstaaten handeln vor allem aus Sicherheits-, Handels-, Wasser- und Machtinteressen; westliche Werteübertragung allein wird ihre Politik nicht ändern.",
+      "Direkte, geschützte Bildungs-, Gesundheits-, Einkommens- und Schutzangebote für Frauen müssen unabhängig vom Erfolg diplomatischer Verhandlungen weiterlaufen – alle drei Modelle gewichten direkte Frauenförderung mit 9,5–10 am höchsten.",
+      "Usbekistan wird von allen drei Modellen als „Schlüsselhebel“ und als aussichtsreichster Nachbar eingestuft (7,5–8,5), Pakistan einhellig als „Konfliktpartei“, Tadschikistan vor allem als Bildungs- und Schutzbrücke.",
+      "Eingefrorene Reserven dürfen nur schrittweise, kontrolliert und nicht frei an Taliban-Ministerien freigegeben werden."
+    ],
+    "divergencePoints": [
+      "„Nachbarländer stellen Bedingungen“: Gemini 9,0, Kimi 8,0, Claude nur 4,5 – Claude hält es für unrealistisch, dass Nachbarn Frauenrechte als Bedingung stellen, und verlangt von ihnen nur Nicht-Ausschluss von Frauen in eigenen Projekten und Bildungs-/Ausreisewege.",
+      "„Diplomatischer Druck & Sanktionen“: Kimi gewichtet ihn mit 4,0 am niedrigsten; Gemini (6,5) und Claude (6,5) höher, wobei Claude ihn als personalisierte Strafverfolgung (IStGH, gezielte Sanktionen, Gender-Apartheid-Kodifizierung) versteht statt als Gipfeldiplomatie.",
+      "Zeithorizont: Gemini und Kimi zielen auf schrittweise Öffnungen im Land; Claude erklärt offen ein „Verschieben auf Zeit“ und priorisiert den Erhalt einer gebildeten Frauengeneration bis zu einer künftigen Machtverschiebung.",
+      "Einfluss der Nachbarn: Claude bewertet alle acht Länder niedriger als Gemini und Kimi, weil es Einfluss allein daran misst, ob ein Land die Lage der Frauen verbessern kann, und die Kandahar-Führung für kaum wirtschaftlich beeinflussbar hält.",
+      "Rollen: China ist bei Gemini und Claude „Regime-Stabilisierer“, bei Kimi „Pragmatisch-abwartend“; Turkmenistan ist bei Gemini und Kimi „Pragmatisch-abwartend“, bei Claude „Distanz / Opposition“."
+    ],
+    "neighborDivergenceHighlight": "Russland zeigt mit 3,4 Punkten die größte Spannweite beim Einfluss-Wert: Gemini 7,4, Kimi 5,5, Claude 4,0. Gemini sieht in der Anerkennung von Juli 2025 einen nutzbaren Hebel über das Moskau-Format, Claude dagegen einen bereits ohne Gegenleistung verspielten Trumpf. Zweitgrößte Differenz: Turkmenistan (5,8 / 5,0 / 3,5) samt Rollenwechsel von „Pragmatisch-abwartend“ zu „Distanz / Opposition“."
+  }
+}

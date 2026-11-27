@@ -1,0 +1,68 @@
+[
+  {
+    "id": "central-asia",
+    "name": "Zentralasien-Korridor",
+    "regionLabel": "Norden · Usbekistan, Turkmenistan & Nachbarn",
+    "color": "#F59E0B",
+    "shareBefore": 18,
+    "shareCurrent": 48,
+    "shareNote": "~48 % aller afghanischen Importe (Weltbank)",
+    "hubs": [
+      "Termez / Hairatan (Usbekistan)",
+      "Torghundi / Serhetabat (Turkmenistan)",
+      "Schirchan Bandar (Tadschikistan)"
+    ],
+    "commodities": [
+      "Treibstoff & Stromimporte",
+      "Weizenmehl & Grundnahrungsmittel",
+      "Baumwolle, Trockenfrüchte & Industrieinputs"
+    ],
+    "keyProject": "Trans-Afghan-Eisenbahn & Termez International Trade Center",
+    "geopoliticalTakeaway": "Usbekistan und Kasachstan bauen die Nordachse zur wichtigsten Versorgungsader Kabuls aus – und verknüpfen diese nicht mit Frauenrechten, sondern mit Wasserdiplomatie und Zugang zu Südasien.",
+    "source": "Weltbank / Times of Central Asia"
+  },
+  {
+    "id": "iran",
+    "name": "Iran- & Tschabahar-Route",
+    "regionLabel": "Westen · Iran & Indischer Ozean",
+    "color": "#EF4444",
+    "shareBefore": 24,
+    "shareCurrent": 46,
+    "shareNote": "~46 % aller afghanischen Importe (Weltbank)",
+    "hubs": [
+      "Hafen Tschabahar (Golf von Oman)",
+      "Islam Qala / Dogharun",
+      "Bahnstrecke Khaf–Herat"
+    ],
+    "commodities": [
+      "Kraftstoffe & Petrochemie",
+      "Seefracht (inkl. Indien-Transit)",
+      "Baumaterial & Konsumgüter"
+    ],
+    "keyProject": "Zoll- & Hafennachlässe in Tschabahar + Güterbahn Khaf–Herat",
+    "geopoliticalTakeaway": "Teheran nutzt den Bruch zwischen Kabul und Islamabad gezielt aus: Rabatte im Hafen Tschabahar und die Bahnlinie nach Herat binden Afghanistan wirtschaftlich nach Westen – trotz Helmand-Wasserstreit.",
+    "source": "Weltbank / KabulNow"
+  },
+  {
+    "id": "pakistan",
+    "name": "Pakistan-Transitachse",
+    "regionLabel": "Südosten · Durand-Linie & Karatschi",
+    "color": "#64748B",
+    "shareBefore": 58,
+    "shareCurrent": 6,
+    "shareNote": "Historischer Einbruch (< 2 % bei Grenzblockaden, inkl. Restkorridore)",
+    "hubs": [
+      "Torkham (Khyber-Pass)",
+      "Spin Boldak / Chaman",
+      "Hafen Karatschi"
+    ],
+    "commodities": [
+      "Historisch: Frischwaren, Zement, Transitgüter",
+      "Heute: stark gestörter Rest- und Kohlehandel",
+      "Verderbliche Agrarexporte stark eingebrochen"
+    ],
+    "keyProject": "Blockierter APTTA-Transit & gefährdeter CPEC-Zugang",
+    "geopoliticalTakeaway": "Wiederholte Grenzschließungen, Massenabschiebungen und Kämpfe wegen der TTP haben Pakistans jahrzehntelanges Transitmonopol zerstört – der Handel wich dauerhaft nach Norden und Westen aus.",
+    "source": "Weltbank / UNHCR / MEI"
+  }
+]
