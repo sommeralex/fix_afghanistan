@@ -18,6 +18,12 @@ Wenn künftig weitere KI-Modelle oder KI-Agenten (z. B. Kimi, Claude, GPT, DeepS
 6. **Trennung von Fakten und KI-Meinung:** Vermische niemals journalistische Daten (`data/actors.json`, `data/corridors.json`) mit KI-Empfehlungen (`data/ai-perspectives.json`).
 7. **Build-Check:** Nach jeder Änderung `npm run build` und `npx tsc --noEmit` ausführen.
 
+## Digital Experience ist ein Freigabekriterium
+
+- Neue oder geänderte Dossier-Abläufe müssen ohne Vorwissen verständlich sein: nächste Handlung, Bedeutung des Ergebnisses und Rückweg sichtbar machen. Beispiel für aktives Lernen: eine Kartenansicht wählen, eine andere Perspektive vergleichen und am Beleg nachvollziehen, warum sich die Einschätzung ändert. Eine gleichwertige Liste bietet Zugang ohne Karte; fehlen Karte oder Quellen, Fehler erklären und einen nutzbaren Rückweg anbieten.
+- Bei jeder solchen Änderung den Erstzugang aus einer normalen Dossier-Adresse auf Handy und per Tastatur prüfen, einschließlich Fokus, 44 × 44 CSS-Pixel für primäre Touch-Aktionen, lesbarer Legenden und einer RTL-Sprache. Helle und dunkle Varianten sowie reduzierte Bewegung prüfen, soweit die Darstellung sie anbietet. Beobachtung und Prüflücken dokumentieren statt pauschal Barrierefreiheit zu behaupten.
+- Fakten, Modellannahmen und KI-Positionen bleiben in der Oberfläche klar getrennt. Fiktive Übungen und reale Daten deutlich kennzeichnen. Erkenntnis durch Vergleich statt Punkte, Ranglisten oder Wettbewerb über reale Gewalt und menschliches Leid.
+
 ## Mehrsprachigkeit
 
 - Die Anwendung unterstützt Deutsch (`de`), Englisch (`en`), Mandarin (`zh`), Persisch (`fa`) und Urdu (`ur`); Persisch und Urdu werden rechts nach links dargestellt.
