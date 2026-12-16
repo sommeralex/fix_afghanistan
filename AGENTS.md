@@ -2,6 +2,8 @@
 
 Dieses Repository bildet die interaktive Geopolitik-Datenvisualisierung **„Afghanistan & die Nachbarn“** (Next.js App Router, TypeScript, Tailwind CSS v4).
 
+**Commit-Nachrichten:** Schreibe den Betreff und einen optionalen Nachrichtentext immer auf Englisch. Das gilt auch für selbst verfasste oder bearbeitete Merge-, Squash- und Revert-Nachrichten. Die Sprachregeln für Dokumentation, Oberfläche und Gespräche bleiben unverändert.
+
 ## Verbindliche Regel beim Ergänzen weiterer KI-Modelle (Multi-AI-Vergleich)
 
 Wenn künftig weitere KI-Modelle oder KI-Agenten (z. B. Kimi, Claude, GPT, DeepSeek, Mistral, Llama) zu diesem Projekt hinzugefügt werden, um ihre eigene Sichtweise zur Lösung des Afghanistan-Konflikts und zum Schutz von Frauenrechten einzubringen, **müssen** folgende Punkte eingehalten werden:
