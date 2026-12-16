@@ -24,3 +24,7 @@ Wenn künftig weitere KI-Modelle oder KI-Agenten (z. B. Kimi, Claude, GPT, DeepS
 - Die deutschen Originaltexte in `data/` und der deutsche `benchmarkPrompt` bleiben die kanonischen Inhalte. Die Kataloge in `src/i18n/messages/` enthalten ausschließlich lokalisierte Wiedergaben, keine zusätzlichen journalistischen Fakten oder neuen KI-Positionen.
 - Der `benchmarkPrompt` bleibt auch in der Mehrsprachigkeitsverwaltung unübersetzt und unverändert (`translate="no"`), damit kopierte Prompts identisch bleiben.
 - Sprachwahl wird in `localStorage` und als `lang`-URL-Parameter gespeichert. Auch `/api/card` akzeptiert `lang`, damit exportierte PNGs der UI-Sprache entsprechen.
+
+## Produktphasen im ABCThinking-Ökosystem
+
+Bei neuen oder geänderten Produktvorhaben Phase (P1/P2/P3), Status und Beleg getrennt halten. [Repo-Zuordnung und Abnahmekriterien](PRODUCT_PHASES.md). Bestehende Planung und Priorisierung bleiben unverändert.
